@@ -11,7 +11,6 @@ import net.minecraft.util.Formatting;
 public class ArmorAlertHandler {
 
     private static long lastAlertTime = 0;
-    private static final long ALERT_COOLDOWN = 10000;
 
     public static void checkArmor(MinecraftClient client) {
         if (client.player == null) return;
@@ -66,3 +65,4 @@ public class ArmorAlertHandler {
         }
     }
 }
+
